@@ -1,4 +1,8 @@
-<h1 align="center">Mohamed Rahmani</h1>
+<h1 align="center">Hi there, I'm Mohamed Rahmani 👋</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=AI+&;Data+Science;engineering;" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <b>AI & Data Science engineering student with a strong Software Engineering / Full-Stack foundation, building intelligent and scalable systems.</b>
