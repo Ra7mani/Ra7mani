@@ -18,9 +18,9 @@
 - Hands-on **Full-Stack** experience, mainly **ASP.NET Core & Angular**, plus Flutter for mobile, Clean Architecture, REST APIs and CI/CD.
 - Growing into **Machine Learning, Data Science, NLP and Generative AI**: I build intelligent features on top of reliable software systems.
 - Goal: become an **AI Engineer / ML Engineer / Data Scientist** while keeping strong software engineering skills.
-- 🔎 Looking for **internships and job opportunities in Germany and France**.
+- 🔎 Looking for **internships and job opportunities**.
 
-> 🇫🇷 *Élève ingénieur en IA & Data Science avec une solide base en développement logiciel Full-Stack, à la recherche de stages et d'opportunités en Allemagne et en France.*
+> *Élève ingénieur en IA & Data Science avec une solide base en développement logiciel Full-Stack, à la recherche de stages et d'opportunités professionnelles.*
 
 ## Portfolio
 
@@ -218,7 +218,7 @@ Management application for electric-vehicle charging stations, with OCR-based li
 
 ## Contact
 
-Open to **internships and job opportunities in Germany and France**. Feel free to reach out.
+Open to **internships and job opportunities**. Feel free to reach out.
 
 <p align="center">
   <a href="https://mohamedrahmani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
