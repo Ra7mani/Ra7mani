@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Mohamed Rahmani 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Engineering" alt="AI & Data Science Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=AI+%26+Data+Science+Engineer" alt="AI & Data Science Engineer" />
 </p>
 
 <p align="center">
