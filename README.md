@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mohamedrahmani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mohamedrahmani.vercel.app-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mohamedrahmani.website"><img src="https://img.shields.io/badge/Portfolio-mohamedrahmani.vercel.app-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohamed-rahmani-4947b3258"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Rahmani-22D3EE?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:medrahmeni1@gmail.com"><img src="https://img.shields.io/badge/Email-medrahmeni1%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -29,7 +29,7 @@
 ## Portfolio
 
 My portfolio has my projects, experience and contact details in one place:
-**[mohamedrahmani.vercel.app](https://mohamedrahmani.vercel.app)**
+**[mohamedrahmani.vercel.app](https://mohamedrahmani.website)**
 
 ---
 
@@ -73,7 +73,7 @@ Management application for electric-vehicle charging stations, with OCR-based li
 | Designet LMS | Learning management system with student, teacher and admin spaces | Laravel | [repo](https://github.com/Ra7mani/Designet-LMS) |
 | Delivery Management System | Management of delivery operations | Java | [repo](https://github.com/Ra7mani/Delivery-Project) |
 
-➡️ **More details on my portfolio: [mohamedrahmani.vercel.app](https://mohamedrahmani.vercel.app)**
+➡️ **More details on my portfolio: [mohamedrahmani.vercel.app](https://mohamedrahmani.website)**
 
 ---
 
@@ -225,7 +225,7 @@ Management application for electric-vehicle charging stations, with OCR-based li
 Open to **internships and job opportunities**. Feel free to reach out.
 
 <p align="center">
-  <a href="https://mohamedrahmani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mohamedrahmani.website"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohamed-rahmani-4947b3258"><img src="https://img.shields.io/badge/LinkedIn-22D3EE?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:medrahmeni1@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/Ra7mani"><img src="https://img.shields.io/badge/GitHub-22D3EE?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"></a>
